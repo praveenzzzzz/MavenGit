@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="AutomationSuite">
+
+    <test name="RunSelectedPackages">
+        <packages>
+            <package name="base"/>
+            <package name="tests"/>
+            <package name="utils"/>
+        </packages>
+    </test>
+
+</suite>
